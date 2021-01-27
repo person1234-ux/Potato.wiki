@@ -1,2 +1,2 @@
 Welcome to the Potato wiki!
-<blockquote class="imgur-embed-pub" lang="en" data-id="XTZc05X" data-context="false" ><a href="//imgur.com/XTZc05X"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+![](<blockquote class="imgur-embed-pub" lang="en" data-id="XTZc05X" data-context="false" ><a href="//imgur.com/XTZc05X"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>)
