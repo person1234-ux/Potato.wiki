@@ -1,2 +1,2 @@
 Welcome to the Potato wiki!
-![](https://github.com/person1234-ux/Potato/blob/master/Screenshot%20(19).png)
+![Super Potato Crafting recipe](https://github.com/person1234-ux/Potato/blob/master/Screenshot%20(19).png)
